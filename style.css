@@ -1,0 +1,29 @@
+h1{
+    text-align: center;
+}
+img{
+    width: 164px;
+    border-radius: 47%;
+    display: block;
+    margin: auto;
+
+}
+#zer{
+    background: beige;
+}
+#zer p{
+    text-align: center;
+}
+#zer ul{
+    list-style: none;
+    border: 11px;
+    display: flex;
+    justify-content: space-around;
+}
+#zer ul li{
+    background-color: cadetblue;
+    width: 34px;
+    text-align: center;
+    padding: 12px;
+    box-shadow: 10px 10px 10px gray;
+}
